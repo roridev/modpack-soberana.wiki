@@ -32,7 +32,42 @@ Como a ideia é instalar mods e não cavalos de tróia, optei pelo ferium, por e
 
 > <sub> Exemplo do [PolyMC](https://polymc.org/) taxando quem não pagou pelo jogo.
 
+Para instalar o ferium, baixe ele: <sub> [Windows](https://github.com/gorilla-devs/ferium/releases/download/v4.1.10/ferium-windows-msvc.zip) | [Mac](https://github.com/gorilla-devs/ferium/releases/download/v4.1.10/ferium-macos-x64.zip) (Intel) | [Mac](https://github.com/gorilla-devs/ferium/releases/download/v4.1.10/ferium-macos-arm.zip) (M1) | Linux (Se você precisar de ajuda pra baixar algo da repo, me chame na DM) </sub>
 
+1. Extraia o arquivo zip em uma pasta de sua preferencia (em um lugar de facil acesso)
+
+## Tutorial
+
+Agora que você já tem todos os pre-requisitos, já podemos instalar o modpack.  
+A parte mais dificil você já fez, de agora em diante é fácil. 
+
+1. Abra a pasta aonde o ferium foi extraido.    
+![image](https://user-images.githubusercontent.com/36565196/192309897-ba606068-746e-4a67-b0bc-ff2baed5238c.png)
+
+
+Windows:
+--- 
+2. Aperte Shift+Botão direito do mouse e clique em "Abrir Janela do PowerShell aqui"  
+![image](https://user-images.githubusercontent.com/36565196/192310359-267f8da2-fb55-4d77-85d3-11ef651f777f.png)
+
+3. Digite os seguinte comandos:
+```
+.\ferium.exe modpack add soberana-basics
+```
+Aperte enter e em seguida:
+
+```
+.\ferium.exe modpack upgrade
+```
+Aperte enter denovo.
+
+Ele vai abrir uma janela perguntando onde você quer instalar o modpack.
+
+O padrão dele é o que queremos, simplesmente aperte <kbd>Prosseguir</kbd>.
+
+Ele vai baixar todos os mods pra você, e *acabou*!
+
+Quando tiver alguma atualização é só rodar o segundo comando que ele vai atualizar tudo pra você.
 
 
 
