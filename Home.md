@@ -22,7 +22,10 @@ Para instalar o quilt, baixe ele: <sub> [Universal](https://maven.quiltmc.org/re
 O ferium é um gerenciador de mods e modpacks que facilita a instalação do modpack.  
 Infelismente ele só está disponivel pelo terminal e não possui GUIs oficiais (ainda).
 
-Optei utilizar ele pois a grande maioria dos launchers gráficos requerem uma conta da Microsoft para adicionar contas offline (pirata).    O ferium por ele mecher diretamente com a pasta mods da `.minecraft` não importa e nem deve checkar se sua conta é original ou não!
+Optei utilizar ele pois a grande maioria dos launchers gráficos requerem uma conta da Microsoft para adicionar contas offline (pirata).
+Isso quando essa opção nem se quer existe e você tem que baixar versões "crackeadas" em sites com ~procedência duvidosa~.  
+
+Como a ideia é instalar mods e não cavalos de tróia, optei pelo ferium, por ele mecher diretamente com a pasta mods da `.minecraft` não importa e nem deve checkar se sua conta é original ou não!  
 
 
 ![image](https://user-images.githubusercontent.com/36565196/192264889-f014629a-0180-493e-91da-2ea0179a096d.png)
