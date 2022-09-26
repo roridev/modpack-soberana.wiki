@@ -70,4 +70,21 @@ Ele vai baixar todos os mods pra você, e *acabou*!
 Quando tiver alguma atualização é só rodar o segundo comando que ele vai atualizar tudo pra você.
 
 
+Mac/*nix
+---
+A **unica coisa** que muda é que nos comandos a barra muda.
+
+```
+./ferium modpack add soberana-basics
+```
+```
+./ferium modpack upgrade
+```
+
+*Talvez* seja necessário dar permissão para o arquivo executar, você pode fazer isso com:
+
+```
+chmod +x ./ferium
+```
+
 
