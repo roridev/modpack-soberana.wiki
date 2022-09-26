@@ -72,7 +72,7 @@ Quando tiver alguma atualização é só rodar o segundo comando que ele vai atu
 
 Mac/*nix
 ---
-A **unica coisa** que muda é que nos comandos a barra muda.
+A **unica coisa** que muda é que nos comandos a barra não é invertida.
 
 ```
 ./ferium modpack add soberana-basics
