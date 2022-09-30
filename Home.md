@@ -56,14 +56,15 @@ Windows:
 ```
 Aperte enter e em seguida:
 
+Ele vai abrir uma janela perguntando onde você quer instalar o modpack.
+
+O padrão dele é o que queremos, simplesmente aperte <kbd>Selecionar Pasta</kbd>.
+
 ```
 .\ferium.exe modpack upgrade
 ```
 Aperte enter denovo.
 
-Ele vai abrir uma janela perguntando onde você quer instalar o modpack.
-
-O padrão dele é o que queremos, simplesmente aperte <kbd>Prosseguir</kbd>.
 
 Ele vai baixar todos os mods pra você, e *acabou*!
 
