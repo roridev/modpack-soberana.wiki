@@ -72,6 +72,10 @@ Quando tiver alguma atualização é só rodar o segundo comando que ele vai atu
 
 Mac/*nix
 ---
+
+## Flatpack não é suportado. Se vire.  
+
+
 A **unica coisa** que muda é que nos comandos a barra não é invertida.
 
 ```
