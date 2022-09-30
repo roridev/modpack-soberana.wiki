@@ -47,7 +47,7 @@ A parte mais dificil você já fez, de agora em diante é fácil.
 
 Windows:
 --- 
-2. Aperte Shift+Botão direito do mouse e clique em "Abrir Janela do PowerShell aqui"  
+2. Aperte Shift+Botão direito do mouse **no espaço em branco da pasta** e clique em "Abrir Janela do PowerShell aqui"  
 ![image](https://user-images.githubusercontent.com/36565196/192310359-267f8da2-fb55-4d77-85d3-11ef651f777f.png)
 
 3. Digite os seguinte comandos:
