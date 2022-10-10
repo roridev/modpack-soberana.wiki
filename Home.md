@@ -54,6 +54,11 @@ Windows:
 ```
 .\ferium.exe modpack add soberana-basics
 ```
+ou
+```
+.\ferium.exe modpack add soberana-extra
+```
+
 Aperte enter e em seguida:
 
 Ele vai abrir uma janela perguntando onde você quer instalar o modpack.
