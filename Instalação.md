@@ -49,6 +49,14 @@ Windows:
 ![image](https://user-images.githubusercontent.com/36565196/192310359-267f8da2-fb55-4d77-85d3-11ef651f777f.png)
 
 3. Digite os seguinte comandos:
+
+> **Nota**
+>
+> A partir de 11 de outubro de 2022 o servidor conta  
+> com duas listas de mods recomendados.  
+> [Leia mais sobre aqui](Diferença-entre-os-modpacks)  
+
+
 ```
 .\ferium.exe modpack add soberana-basics
 ```
