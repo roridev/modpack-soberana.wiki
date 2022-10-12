@@ -1,5 +1,3 @@
-# Instalação
-
 ## Pre-requisitos
 
 ### [`quilt`](https://quiltmc.org/)
