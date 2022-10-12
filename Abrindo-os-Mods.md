@@ -6,5 +6,6 @@ TLauncher
 1. Clique no seletor de versões
 2. Procure por "Versão quilt-loader-0.XX.X-beta.X-1.19.2"
 3. Selecione essa versão
+4. Clique em "Entrar no jogo"
 
 ![image](https://user-images.githubusercontent.com/36565196/195460502-99e7110e-57f9-4470-a126-39e036357781.png)
