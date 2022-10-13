@@ -64,7 +64,7 @@ Windows:
 ```
 ou
 ```
-.\ferium.exe modpack add soberana-extra
+.\ferium.exe modpack add soberana-extras
 ```
 
 Aperte enter e em seguida:
