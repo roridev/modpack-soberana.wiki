@@ -6,7 +6,7 @@ Essa página da wiki existe para demarcar a diferença e ajudar na escolha dos j
 ---
 É a primeira lista de mods recomendados, utilizados pela maioria do servidor atualmente.  
 O foco principal do modpack é **otimização** e a adição de **mods que não alteram a gameplay do vanilla** (jogo sem mods) de maneira considerável.  
-> Jogar com esse modpack é recomendado se você **não quer perder o sentimento do jogo vanilla** e **não quer sua tela cheia de informações** mas quer que o jogo rode mais leve e tenha alguns mods opcionais que facilitem sua vida (ex: [zoom]() [padrão: <kbd>c</kbd>]).
+> Jogar com esse modpack é recomendado se você **não quer perder o sentimento do jogo vanilla** e **não quer sua tela cheia de informações** mas quer que o jogo rode mais leve e tenha alguns mods opcionais (ex: [zoom](https://modrinth.com/mod/ok-zoomer) [padrão: <kbd>c</kbd>]).
 
 
 `soberana-extras`
