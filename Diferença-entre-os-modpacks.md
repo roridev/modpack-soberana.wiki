@@ -1,6 +1,6 @@
 A partir de 11 de outubro, o servidor conta com dois sets de mods recomendados [`soberana-classics`]() e [`soberana-extras`]().
 
-Essa página da wiki existe para demarcar a diferença e ajudar aos jogadores escolherem qual é a melhor escolha para ele/a/u.
+Essa página da wiki existe para demarcar a diferença e ajudar na escolha dos jogadores.
 
 `soberana-classics`
 ---
