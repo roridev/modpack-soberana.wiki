@@ -12,6 +12,8 @@ Para instalar o quilt, baixe ele: <sub> [Universal](https://maven.quiltmc.org/re
 
 2. Verifique se a versão do Minecraft é igual a: `1.19.2`  
 
+> Nota: Aparentemente a versão `beta.4` está **quebrada**. __Baixe a `beta.3`__
+
 3. Clique em `Install`.
 
 
@@ -103,4 +105,5 @@ A **unica coisa** que muda é que nos comandos a barra não é invertida.
 chmod +x ./ferium
 ```
 
+> Prossiga para [Abrindo os Mods](Abrindo-os-Mods)
 
