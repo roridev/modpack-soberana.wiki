@@ -1,4 +1,4 @@
-A partir de 11 de outubro, o servidor conta com dois sets de mods recomendados [`soberana-basics`]() e [`soberana-extras`]().
+A partir de 11 de outubro, o servidor conta com dois sets de mods recomendados [`soberana-basics`](https://modrinth.com/modpack/soberana-basics) e [`soberana-extras`](https://modrinth.com/modpack/soberana-extras).
 
 Essa página da wiki existe para demarcar a diferença e ajudar na escolha dos jogadores.
 
@@ -22,6 +22,19 @@ O foco principal desse modpack é **melhorar a qualidade de vida**, mesmo que al
 
 
 # Como trocar de modpack
+> O tutorial abaixo pressupõe que você já com um terminal (powershell) aberto na *pasta do ferium*.
+
+1. Execute `ferium modpack list` para saber quais modpacks você tem instalado  
+
+2. Execute `ferium modpack add <nome-do-modpack>` para adicionar o outro modpack (no meu caso `soberana-basics`)  
+
+3. Execute `ferium modpack switch` e escolha o modpack  
+
+4. Execute `ferium modpack upgrade`
+
+Video do processo completo:
+
+[![asciicast](https://asciinema.org/a/068QhKCSwqv29Hb2C86fLRwZr.svg)](https://asciinema.org/a/068QhKCSwqv29Hb2C86fLRwZr)
 
 
 
