@@ -18,7 +18,7 @@ O foco principal desse modpack é **melhorar a qualidade de vida**, mesmo que al
 
 **Contém TUDO que tem no `soberana-basics`**, é apenas uma *expansão* que você pode testar (e continuar usando se quiser, se não gostar é só [trocar entre os modpacks](#como-trocar-de-modpack))
 
-> Jogar com esse modpack é recomendado se você **não importa em ter uma tela lotada de informações** e **o sentimento do jogo vanilla não importa pra você**.
+> Jogar com esse modpack é recomendado se você **não importa em ter possivelmente uma tela lotada de informações** e **gosta de ter um jogo customizado**.
 
 
 # Como trocar de modpack
