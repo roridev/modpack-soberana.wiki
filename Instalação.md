@@ -83,6 +83,7 @@ Ele vai baixar todos os mods pra você, e *acabou*!
 
 Quando tiver alguma atualização é só rodar o segundo comando que ele vai atualizar tudo pra você.
 
+> Prossiga para [Abrindo os Mods](Abrindo-os-Mods)
 
 Mac/*nix
 ---
